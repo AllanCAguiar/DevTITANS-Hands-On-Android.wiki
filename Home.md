@@ -1,6 +1,6 @@
 Welcome to the DevTITANS-Hands-On-Android wiki!
 
-- Alunos:
+## Alunos:
   - AllanCAguiar - Allan Carvalho de Aguiar
   - frostmournie - Felipe da Silva Vieira
   - icarogama - Icaro Farias da Gama
@@ -8,3 +8,51 @@ Welcome to the DevTITANS-Hands-On-Android wiki!
   - LearningDevJosinel - Josinel da Silva Galucio
   - rebecagxavier - Rebeca Gabrielle Xavier Martins de Mello
   - warlikeofchaos - Diego Augusto de Abreu Furtado
+
+
+## Atividades:<br>
+
+2.1 - LoginScreen Composable<br>
+Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+ 
+Finalizada no dia: 11/09
+
+Prints:
+
+2.2 - LoginScreen ViewModel<br>
+Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+
+Finalizada no dia: 11/09
+
+3.1 - Preferências ViewModel<br>
+Responsáveis:<br> 
+
+3.2 - Preferências Navegação<br> 
+Responsáveis:<br> 
+
+3.3 - Preferências Composable<br>
+Responsáveis:<br> 
+
+4 - Autenticação<br> 
+Responsáveis:<br> 
+
+5 - List Composable<br>
+Responsáveis:<br> 
+
+6 - Banco de Dados das Senhas<br>
+Responsáveis:<br> 
+
+6.1 - List ViewModel<br>
+Responsáveis:<br> 
+
+6.2 - List Navegação<br>
+Responsáveis:<br> 
+
+7 - EditList Composable<br>
+Responsáveis:<br> 
+
+7.1 - EditList Navegação<br>
+Responsáveis:<br> 
+
