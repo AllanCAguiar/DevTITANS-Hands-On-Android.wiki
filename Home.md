@@ -24,7 +24,7 @@ Prints:
 Responsáveis:<br> 
  - Allan Carvalho de Aguiar
 
-Finalizada no dia: 11/09
+Finalizada no dia: 12/09
 
 3.1 - Preferências ViewModel<br>
 Responsáveis:<br> 
