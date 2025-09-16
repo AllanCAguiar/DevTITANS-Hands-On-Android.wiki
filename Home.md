@@ -31,6 +31,9 @@ Responsáveis:<br>
 
 3.2 - Preferências Navegação<br> 
 Responsáveis:<br> 
+ - Rebeca Gabrielle Xavier Martins de Mello
+
+Finalizada no dia: 14/09
 
 3.3 - Preferências Composable<br>
 Responsáveis:<br> 
