@@ -18,7 +18,11 @@ Responsáveis:<br>
  
 Finalizada no dia: 11/09
 
-Prints:
+Preview da LoginScreen<br>
+<img width="729" height="938" alt="Screenshot From 2025-09-11 23-00-50" src="https://github.com/user-attachments/assets/09110030-6a7d-443f-8b50-90d7fe992540" />
+
+LoginScreen no emulador<br>
+<img width="634" height="978" alt="Screenshot From 2025-09-12 11-30-15" src="https://github.com/user-attachments/assets/28d0b936-3b9f-49bf-bc4e-412d58341739" />
 
 2.2 - LoginScreen ViewModel<br>
 Responsáveis:<br> 
