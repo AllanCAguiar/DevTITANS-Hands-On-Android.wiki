@@ -46,7 +46,10 @@ Responsáveis:<br>
 Responsáveis:<br> 
 
 5 - List Composable<br>
-Responsáveis:<br> 
+Responsáveis:<br>
+ - Allan Carvalho de Aguiar 
+
+Finalizada no dia: 16/09
 
 6 - Banco de Dados das Senhas<br>
 Responsáveis:<br> 
