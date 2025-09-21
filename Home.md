@@ -51,7 +51,10 @@ Responsáveis:<br>
 Finalizada no dia: 20/09
 
 4 - Autenticação<br> 
-Responsáveis:<br> 
+Responsáveis:<br>
+ - Felipe da Silva Vieira
+
+Finalizada no dia: 20/09
 
 5 - List Composable<br>
 Responsáveis:<br>
@@ -61,16 +64,31 @@ Finalizada no dia: 16/09
 
 6 - Banco de Dados das Senhas<br>
 Responsáveis:<br> 
+ - Diego Augusto de Abreu Furtado
+ 
+Finalizada no dia: 20/09
 
 6.1 - List ViewModel<br>
 Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+ 
+Finalizada no dia: 20/09
 
 6.2 - List Navegação<br>
 Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+ 
+Finalizada no dia: 20/09
 
 7 - EditList Composable<br>
 Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+ 
+Finalizada no dia: 20/09
 
 7.1 - EditList Navegação<br>
 Responsáveis:<br> 
+ - Allan Carvalho de Aguiar
+ 
+Finalizada no dia: 20/09
 
