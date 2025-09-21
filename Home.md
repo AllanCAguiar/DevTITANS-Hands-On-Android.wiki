@@ -32,6 +32,10 @@ Finalizada no dia: 12/09
 
 3.1 - Preferências ViewModel<br>
 Responsáveis:<br> 
+ - Rebeca Gabrielle Xavier Martins de Mello
+ - Allan Carvalho de Aguiar
+
+Finalizada no dia: 20/09
 
 3.2 - Preferências Navegação<br> 
 Responsáveis:<br> 
@@ -41,6 +45,10 @@ Finalizada no dia: 14/09
 
 3.3 - Preferências Composable<br>
 Responsáveis:<br> 
+ - Rebeca Gabrielle Xavier Martins de Mello
+ - Allan Carvalho de Aguiar
+
+Finalizada no dia: 20/09
 
 4 - Autenticação<br> 
 Responsáveis:<br> 
